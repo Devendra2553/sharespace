@@ -1,0 +1,179 @@
+.container{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box{
+    width: 500px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    justify-content: center;
+    grid-gap: 10px;
+    padding: 20px;
+    margin: 10px 50px;
+}
+
+.profile_pic{
+    object-fit: cover;
+    box-shadow: 0px 0px 0px 1px #606060;
+    justify-self: start;
+    margin: 5px;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.account{
+    margin: 5px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+input, textarea{
+    padding: 5px;
+}
+
+.container_post{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.content{
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.post{
+    object-fit: cover;
+    height: 300px;
+    width: 450px;
+    border-radius: 8px;
+}
+
+.disc{
+    margin-inline: 5px;
+    padding: 5px 10px;
+    border-radius: 3px;
+    border: solid black 1px;
+}
+
+.cm{
+    width: 100%;
+}
+
+.disc:hover, button:hover{
+    cursor: pointer;
+    background-color: #ffffffd0;
+}
+
+.b{
+    border: none;
+    color: #ffffff;
+    background-color: #6084bd;
+}
+
+.b:hover{
+    background-color: #436397;
+}
+
+.post_updt{
+    width: 100%;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.posts-section{
+    max-height: 350px;
+}
+
+.comments-section{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+.comments{
+    display: flex;
+    flex-direction: column;
+    height: 380px;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+
+.comment{
+    padding: 10px;
+    width: 400px;
+    overflow-wrap: break-word;
+}
+
+.button{
+    font-weight: 500;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: #6084bd;
+    color: white;
+    border: none;
+    padding: 5px;
+}
+
+.button:hover{
+    background-color: #436397;
+}
+
+.btns{
+    grid-column: 1/3;
+    display: grid;
+    grid-template-columns: 50% auto;
+    column-gap: 10px;
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+.logout{
+    grid-column: 1/3; 
+    text-align:center;
+    background-color: rgb(230, 75, 75);
+}
+
+.logout:hover{
+    cursor: pointer;
+    background-color: rgb(200, 67, 67);
+}
+
+.del{
+    border: none;
+    background-color: rgb(230, 75, 75);
+    color: white;
+}
+
+.del:hover{
+    background-color: rgb(200, 67, 67);
+}
+
+.add{
+    grid-column: 1/3; 
+}

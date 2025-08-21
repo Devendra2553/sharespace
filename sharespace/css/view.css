@@ -1,0 +1,180 @@
+img{
+    height: 50px;
+}
+
+.heading{
+    font-family: 'Eras ITC';
+    font-weight: 500;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+}
+
+.container{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.showbox{
+    margin-left: 10px;
+}
+
+.show{
+    max-width: 200px;
+    overflow-wrap: break-word;
+}
+
+.usr{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.box{
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    max-width: 400px;
+}
+
+.profile_pic{
+    grid-row: 1/5;
+    object-fit: cover;
+    box-shadow: 0px 0px 0px 1px #606060;
+    justify-self: start;
+    margin: 5px;
+    height: 200px;
+    width: 200px;
+    border-radius: 5%;
+}
+
+
+
+.container_post{
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.content{
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    margin: 30px;
+    padding: 5px;
+}
+
+.post-section{
+    width: 250px;
+}
+
+.account{
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.userprofile{
+    box-shadow: 0px 0px 1px 1px #263347;
+    object-fit: cover;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    margin-left: 8px;
+}
+
+.username{
+    margin: 10px;
+    transform: translate(0, -3px);
+}
+
+.post{
+    object-fit: cover;
+    height: 250px;
+    width: inherit;
+    border-radius: 8px;
+    max-width: 100%;
+    margin-bottom: -3px;
+}
+
+.disc{
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: -3px;
+}
+
+.comments-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    border: solid rgba(0, 0, 0, 0.5) 1px;
+    border-radius: 5px;
+    width: 250px;
+    margin-left: 10px;
+}
+
+.comments{
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    overflow: scroll;
+    scrollbar-width: none;
+    padding-top: 5px;
+}
+
+.comment{
+    padding: 10px;
+    overflow-wrap: break-word;
+}
+
+.type{
+    margin: 10px;
+    margin-top: 0;
+    display: flex;
+}
+
+input{
+    margin-right: 5px;
+    width: 100%;
+    padding: 10px;
+}
+
+.like, .unlike, .likes_count {
+    height: 20px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.hide {
+    display: none;
+}
+
+.likes{
+    color: #436397;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    margin-top: 5px; 
+}
+
+.button{
+    font-weight: 500;
+    font-size: 15px;
+    border: solid black 1px;
+    border-radius: 2px;
+    background-color: white;
+    padding: 5px;
+}
+
+.button:hover{
+    background-color: rgb(240, 240, 240);
+    cursor: pointer;
+}

@@ -1,0 +1,211 @@
+html {
+    background-color:#436397;
+    background-attachment: fixed;
+    scrollbar-width: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: Carosello;
+    src: url("../css/Carosello.otf");
+}
+
+* {
+    font-family: 'helvetica';
+}
+
+.logo {
+    font-family: 'Carosello';
+    font-weight: 100;
+    font-size: 100px;
+    color: aliceblue;
+    margin-left: 20px;
+    text-shadow: 2px 2px 8px #00000070;
+}
+
+.container{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box{
+    width: 500px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    justify-content: center;
+    grid-gap: 10px;
+    padding: 20px;
+    margin: 10px 50px;
+}
+
+.button{
+    font-weight: 500;
+    font-size: 15px;
+    border-radius: 5px;
+    background-color: #6084bd;
+    color: white;
+    border: none;
+    padding: 5px;
+}
+
+.button:hover{
+    background-color: #436397;
+}
+
+.abtn{
+    grid-column: 1/3; 
+    text-align:center;
+    text-decoration: none;
+}
+
+#label-login{
+    color: #436397;
+    grid-column: 1/3; 
+    text-align:center; 
+    margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    scrollbar-width: none;
+    background-color:#436397;
+    background-attachment: fixed;
+    font-family: 'Calibri';
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.greeting {
+    position: fixed;
+    background-color: rgb(25, 42, 72);
+    color: white;
+    width: 95%;
+    padding: 10px;
+    padding-inline: 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 30px;
+    top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.manageheading{
+    font-family: 'Eras ITC';
+    font-weight: 600;
+}
+
+.main-logo{
+    font-weight: lighter;
+    font-size: 30px;
+    font-family: 'Carosello';
+}
+
+.switch{
+    font-weight: 600;
+    font-size: 20;
+    font-family: 'Calibri';
+    background-color: white;
+    color: #263347;
+    border-radius: 3px;
+    padding: 5px;
+    padding-inline: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.switch:hover{
+    transform: translateX(5px);
+}
+
+.extra {
+    margin-top: 80px;
+    height: auto;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+/* Users  */
+
+
+table {
+    margin-top: 100px;
+    margin-bottom: 100px;
+    color: #4b5c78;
+}
+
+td,th {
+    background-color: aliceblue;
+    padding: 5px;
+    padding-inline: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+th{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.manage{
+    color: white;
+    background-color:#5b759e;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+}
+
+.manage:hover{
+    background-color:#364a69;
+}
+
+input,
+textarea {
+    padding: 5px;
+    padding-inline: 10px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    outline: none;
+    border: solid black 1px;
+    resize: none;
+}
+
+label {
+    color: #27364e;
+    margin: 5px;
+}
+
+

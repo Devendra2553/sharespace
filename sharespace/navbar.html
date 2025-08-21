@@ -1,0 +1,75 @@
+<html>
+<style>
+    html {
+        background-color:#436397;
+        background-attachment: fixed;
+        scrollbar-width: none;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    * {
+        font-family: 'helvetica';
+    }
+
+    @font-face {
+        font-family: Carosello;
+        src: url("/css/Carosello.otf");
+    }
+
+    #navbar {
+        position: fixed;
+        z-index: 1;
+        top: 10px;
+        background-color: aliceblue;
+        height: 50px;
+        width: 98%;
+        left: 50%;
+        transform: translate(-50%);
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-family: 'Carosello';
+        font-size: 40px;
+        color: #436397;
+        margin-left: 20px;
+    }
+
+    .alink {
+        margin-right: 10px;
+    }
+
+    #navbar a {
+        color: #263347;
+        padding: 14px;
+        text-decoration: none;
+        transition: 0.1s ease;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    #navbar a:hover {
+        color: rgb(90, 120, 170);
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <div id="navbar">
+        <p class="logo">ShareSpace</p>
+        <div class="alink">
+            <a href="feed.php">Feed</a>
+            <a href="chat.php">Chat</a>
+            <a href="profile.php">Account</a>
+        </div>
+    </div>
+</body>
+
+</html>

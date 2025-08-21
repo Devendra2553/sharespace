@@ -1,0 +1,206 @@
+html {
+    background-color:#436397;
+    background-attachment: fixed;
+    scrollbar-width: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: Carosello;
+    src: url("../css/Carosello.otf");
+}
+
+* {
+    font-family: 'helvetica';
+}
+
+.logo {
+    font-family: 'Carosello';
+    font-weight: 100;
+    font-size: 100px;
+    color: aliceblue;
+    margin-left: 20px;
+}
+
+.container{
+    width: 100%;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+body {
+    scrollbar-width: none;
+    background-color:#436397;
+    background-attachment: fixed;
+    font-family: 'Calibri';
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.greeting {
+    z-index: 1;
+    position: fixed;
+    background-color: rgb(25, 42, 72);
+    color: white;
+    width: 95%;
+    padding: 10px;
+    padding-inline: 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 30px;
+    top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.manageheading{
+    font-family: 'Eras ITC';
+    font-weight: 600;
+}
+
+.main-logo{
+    font-weight: lighter;
+    font-size: 30px;
+    font-family: 'Carosello';
+}
+
+.switch{
+    z-index: 3;
+    font-weight: 600;
+    font-size: 20;
+    font-family: 'Calibri';
+    background-color: white;
+    color: #263347;
+    border-radius: 3px;
+    padding: 5px;
+    padding-inline: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.switch:hover{
+    transform: translateX(5px);
+}
+
+.extra {
+    margin-top: 80px;
+    height: auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+
+
+.content{
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 5px;
+    width: 500px;
+}
+
+.post-section{
+    width: 500px;
+}
+
+.account{
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.userprofile{
+    box-shadow: 0px 0px 1px 1px #263347;
+    object-fit: cover;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    margin-left: 8px;
+}
+
+.username{
+    margin: 10px;
+    transform: translate(0, -3px);
+}
+
+.post{
+    object-fit: cover;
+    height: 250px;
+    width: 250px;
+    border-radius: 8px;
+    max-width: 100%;
+    margin-bottom: -3px;
+}
+
+.disc{
+    padding: 5px;
+    border-radius: 5px;
+    margin-bottom: -3px;
+}
+
+.comments-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+    border: solid rgba(0, 0, 0, 0.5) 1px;
+    border-radius: 5px;
+    width: inherit;
+    margin-left: 10px;
+}
+
+.comments{
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    overflow: scroll;
+    scrollbar-width: none;
+    padding-top: 5px;
+}
+
+.comment{
+    padding: 10px;
+    overflow-wrap: break-word;
+}
+
+.delbtn{
+    margin: 5px;
+    background-color:red;
+    padding: 3px 6px;
+    border-radius: 5px;
+    color:white; 
+    border: none;
+    cursor: pointer;
+}
+
+a{
+    z-index: 1;
+    text-decoration: none;
+}
+
+.delcm{
+    z-index: auto;
+    height: 18px;
+    transform: translate(0, 3px);
+}
